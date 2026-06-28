@@ -1,6 +1,6 @@
 
-CommandLine
------------
+# CommandLine
+```
 cd git\rabbithole\
 rm .\README.md
 git status
@@ -11,4 +11,5 @@ ls -la
 git status
 rm .\README.md
 rm .\weird.txt
+```
 
